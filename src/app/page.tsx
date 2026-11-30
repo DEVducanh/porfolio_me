@@ -14,7 +14,7 @@ export default function Home() {
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#about">About</a><a href="#skills">Tech stack</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
         </nav>
-        <a className="header-cta" href={`mailto:${profile.email}`}>Let&apos;s talk <ArrowUpRight size={15} /></a>
+        <a className="header-cta" href="#contact">Let&apos;s talk <ArrowUpRight size={15} /></a>
       </header>
 
       <section className="hero section-wrap" id="home">

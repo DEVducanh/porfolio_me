@@ -3,7 +3,7 @@ export const profile = {
   role: "Junior Full-Stack Developer",
   location: "Hanoi, Vietnam",
   availability: "Open to opportunities",
-  email: "nguyendanh191025@gmail.com",
+  email: "nguyenanh191025@gmail.com",
   phone: "0913 397 866",
   github: "https://github.com/DEVducanh",
   introduction:
