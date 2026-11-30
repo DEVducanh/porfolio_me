@@ -8,7 +8,7 @@ export const profile = {
   github: "https://github.com/DEVducanh",
   introduction:
     "Junior Full-Stack Developer with approximately one year of professional experience developing and maintaining web applications. Experienced in building user interfaces with React.js and Next.js, developing RESTful APIs with Node.js and NestJS, and working with MongoDB and PostgreSQL. Familiar with Docker, Git, GitHub, and Linux-based development and deployment workflows.",
-  yearsExperience: "1 yr",
+  yearsExperience: "~2 yrs",
   gpa: "3.4/4.0",
   certificates: "3",
 };
