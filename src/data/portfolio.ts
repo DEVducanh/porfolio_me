@@ -14,10 +14,10 @@ export const profile = {
 };
 
 export const skillGroups = [
-  { title: "Frontend", skills: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "shadcn/ui", "React Hooks"] },
+  { title: "Frontend", skills: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "shadcn/ui", "Ant Design", "React Hooks", "Zod", "Framer Motion"] },
   { title: "State & data fetching", skills: ["Redux Toolkit", "React Query", "Zustand", "Context API"] },
-  { title: "Backend", skills: ["Node.js", "NestJS", "Python", "RESTful APIs", "JWT", "OAuth 2.0"] },
-  { title: "Databases & tools", skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "Git", "GitHub", "Docker", "Linux", "Postman", "Swagger"] },
+  { title: "Backend", skills: ["Node.js", "NestJS", "Python", "RESTful APIs", "JWT", "OAuth 2.0", "Socket"] },
+  { title: "Databases & tools", skills: ["MongoDB", "PostgreSQL", "MySQL", "Redis", "Jira", "AWS", "Git", "GitHub", "Docker", "Linux", "Postman", "Swagger"] },
 ];
 
 export const projects = [
@@ -27,7 +27,7 @@ export const projects = [
     category: "Farcaster Mini App · NFT Auction",
     title: "BitBid — NFT Auction App",
     description:
-      "An NFT auction web app for Farcaster with real-time bidding, price tracking, and activity updates. Blockchain-based verification supports NFT authenticity in a simple experience for new and experienced collectors.",
+      "Developed a real-time NFT auction web app for Farcaster, focusing on responsive, interactive user interfaces and complex state management with React and TypeScript. Ensured smooth UI updates during real-time bidding and collaborated on blockchain-based verification integrations to support NFT authenticity.",
     stack: [],
     link: "#contact",
     linkLabel: "Discuss this project",
@@ -40,7 +40,7 @@ export const projects = [
     category: "Professional experience · Onechain Technology JSC",
     title: "Game Management CMS — Utopia Platform",
     description:
-      "Built Utopia Platform admin features with React.js, TypeScript, Tailwind CSS, and shadcn/ui. Developed Node.js and NestJS APIs for game and account data backed by MongoDB and PostgreSQL.",
+      "Built a highly interactive, scalable CMS admin dashboard using React.js, TypeScript, Tailwind CSS, and shadcn/ui. Implemented complex data tables and dynamic forms, optimized rendering, and used React Query for efficient data fetching. Developed supporting Node.js and NestJS APIs backed by MongoDB and PostgreSQL.",
     stack: ["React.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Node.js", "NestJS", "MongoDB", "PostgreSQL"],
     link: "#experience",
     linkLabel: "See experience",
@@ -53,7 +53,7 @@ export const projects = [
     category: "Professional experience · Corporate website",
     title: "Corporate Website — onechain.tech",
     description:
-      "Developed web application features with Next.js and TypeScript, integrated backend APIs with Swagger documentation, and used Redux Toolkit and React Query for state management and data fetching.",
+      "Developed a high-performance, SEO-friendly web application using Next.js and TypeScript. Used Redux Toolkit and React Query for state management, integrated backend APIs with Swagger documentation, and bridged frontend logic with backend architecture.",
     stack: ["Next.js", "TypeScript", "Swagger", "Redux Toolkit", "React Query"],
     link: "https://onechain.tech",
     linkLabel: "Visit website",
@@ -78,13 +78,13 @@ export const projects = [
 export const experience = {
   role: "Full-Stack Developer",
   company: "Onechain Technology JSC",
-  period: "Aug 2025 — Nov 2026",
+  period: "Aug 2025 — Oct 2026",
   bullets: [
-    "Developed Game Management CMS administrative interfaces and features using React.js, TypeScript, Tailwind CSS, and shadcn/ui.",
-    "Designed and developed RESTful APIs with Node.js and NestJS for game data and account management, backed by MongoDB and PostgreSQL.",
-    "Built features for the corporate website with Next.js and TypeScript; integrated backend APIs documented with Swagger.",
-    "Used Redux Toolkit and React Query for state management and data fetching, and contributed to integrating a chatbot into the company web platform.",
-    "Maintained web applications, investigated bugs, implemented fixes, and used Docker, Git, and GitHub workflows in Linux environments.",
+    "Developed and optimized a responsive Game Management CMS using React.js, TypeScript, Tailwind CSS, and shadcn/ui, focusing on complex UI components and smooth user experiences.",
+    "Implemented state management and data fetching with Redux Toolkit and React Query, reducing loading times and improving application performance.",
+    "Designed and developed RESTful APIs using Node.js and NestJS, connecting the frontend with MongoDB and PostgreSQL databases.",
+    "Integrated third-party APIs, implemented JWT/OAuth 2.0 authentication, and wrote Swagger documentation.",
+    "Maintained web applications and optimized CI/CD pipelines using Docker, Git, and GitHub workflows for rapid, reliable deployments.",
   ],
 };
 
